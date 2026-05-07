@@ -1,0 +1,3 @@
+_DEPLOYMENT_TYPE=aws-lambda-python
+_FUNCTION_NAME=dpp-qa-poc
+_PYTHON_VERSION=3.12
